@@ -1,0 +1,27 @@
+/* =====================================================================
+   night.css — giao diện đêm "MỘNGMEE" (bấm nút ☾)
+   main.js thêm class .night-mode vào <body>. Phần lớn chỉ cần đổi biến
+   màu; vài khối dùng màu cố định (#fff) nên đổi riêng bên dưới.
+   Luôn gắn file này CUỐI CÙNG để ghi đè các file trước.
+   ===================================================================== */
+
+body.night-mode {
+  --pink-50: #232b52; --pink-100: #2a3360; --pink-200: #161c38; --pink-300: #3a4578;
+  --cream: #1f2747; --ink: #e6e9ff; --ink-soft: #aab3d8;
+  background:
+    radial-gradient(900px 500px at 10% -10%, #26305e, transparent 60%),
+    radial-gradient(700px 500px at 110% 20%, #2b2350, transparent 60%),
+    var(--pink-200);
+}
+.night-mode .site-header { background: rgba(20, 26, 51, .85); border-color: rgba(223, 230, 255, .25); }
+.night-mode .logo b { text-shadow: 0 2px 0 var(--pink-500); }
+.night-mode .hero::before { color: #2a3462; opacity: 1; }
+.night-mode .hero-title { text-shadow: 0 4px 0 #3a4578; }
+
+/* các khối nền trắng → xanh đêm */
+.night-mode .q, .night-mode .faq details, .night-mode .contact-list li, .night-mode .mgmt div,
+.night-mode .form input, .night-mode .form select, .night-mode .form textarea,
+.night-mode .note-form input { background: #283161; color: var(--ink); }
+.night-mode .q.right { background: #213a35; }
+.night-mode .sticky { color: #4a2d36; }       /* giấy note giữ màu sáng nên chữ để tối */
+.night-mode .site-footer { background: #0f1430; }

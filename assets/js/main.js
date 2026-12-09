@@ -41,7 +41,7 @@
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
     }, { threshold: 0.12 });
-    document.querySelectorAll(".card, .stat, .album, .panel, .widget, .gallery figure, .box, .project, .concert, .news-item, .hl article, .artist, .videos .vid")
+    document.querySelectorAll(".panel, .gallery figure, .box, .project, .concert, .news-item, .artist, .videos .vid")
       .forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
   }
 
@@ -51,6 +51,13 @@
   document.body.appendChild(top);
   top.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
   window.addEventListener("scroll", function () { top.classList.toggle("show", window.scrollY > 500); });
+
+  /* ---------- Nút Enter ở trang chào: đặt dreAMEE (Intro) làm nhạc nền, phát ngay khi vào Home ---------- */
+  var enter = document.querySelector("[data-enter]");
+  if (enter) enter.addEventListener("click", function () {
+    var old = load("amee-player", {}) || {};
+    save("amee-player", { i: 0, t: 0, on: true, v: old.v != null ? old.v : 0.8, bg: true, rep: old.rep, shuf: old.shuf });
+  });
 
   /* ---------- 5. Form góp ý ---------- */
   var form = document.getElementById("feedback");

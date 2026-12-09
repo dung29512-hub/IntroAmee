@@ -1,0 +1,174 @@
+/* =====================================================================
+   components.css — các khối dùng lại ở nhiều trang
+   Form · FAQ · quiz · tường lời nhắn · danh sách liên hệ · bảng ·
+   thư viện ảnh · tab · thẻ video · dòng thời gian chấm vàng
+   ===================================================================== */
+
+/* ---------- FORM (Contact, Feedback) ---------- */
+.form { display: grid; gap: 16px; }
+.form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form label { display: block; font-weight: 800; font-size: .9rem; margin-bottom: 6px; }
+.form input, .form select, .form textarea {
+  width: 100%; font: inherit; color: var(--ink); background: #fff;
+  padding: 12px 16px; border-radius: 16px; border: 2px solid var(--pink-200);
+  transition: border-color .2s, box-shadow .2s;
+}
+.form input:focus, .form select:focus, .form textarea:focus {
+  outline: none; border-color: var(--pink-400); box-shadow: 0 0 0 4px var(--pink-100);
+}
+.form textarea { min-height: 130px; resize: vertical; }
+
+/* chấm điểm bằng trái tim: radio ẩn + label ♥ (đảo chiều để tô màu các tim phía trước) */
+.hearts { display: flex; gap: 6px; flex-direction: row-reverse; justify-content: flex-end; }
+.hearts input { display: none; }
+.hearts label { font-size: 1.7rem; cursor: pointer; color: var(--pink-200); margin: 0; transition: color .15s, transform .15s; }
+.hearts label:hover, .hearts label:hover ~ label, .hearts input:checked ~ label { color: var(--pink-500); }
+.hearts label:hover { transform: scale(1.2); }
+
+.thanks {
+  display: none; text-align: center; padding: 18px; border-radius: 18px;
+  background: var(--pink-100); font-weight: 700; color: var(--pink-500);
+}
+.thanks.show { display: block; }
+
+/* ---------- DANH SÁCH LIÊN HỆ (Contact) ---------- */
+.contact-list { list-style: none; display: grid; gap: 14px; }
+.contact-list li {
+  display: flex; gap: 14px; align-items: center; padding: 14px 18px;
+  background: #fff; border-radius: 18px; box-shadow: 0 6px 16px -12px rgba(190, 70, 105, .4);
+}
+.contact-list .ico {
+  width: 44px; height: 44px; flex: none; border-radius: 50%;
+  display: grid; place-items: center; background: var(--pink-100); font-size: 1.2rem;
+}
+.contact-list small { display: block; color: var(--ink-soft); }
+.mgmt { display: grid; gap: 10px; margin-top: 8px; }
+.mgmt div { background: #fff; padding: 14px 18px; border-left: 4px solid var(--pink-400); }
+.mgmt small { display: block; color: var(--ink-soft); }
+
+/* ---------- FAQ (details/summary — không cần JavaScript) ---------- */
+.faq details { background: #fff; border-radius: 18px; margin-bottom: 12px; border: 2px solid var(--pink-100); overflow: hidden; }
+.faq details[open] { border-color: var(--pink-300); }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 16px 20px; font-weight: 800;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "✿"; color: var(--pink-400); font-size: 1.2rem; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(180deg); color: var(--sun); }
+.faq details p { padding: 0 20px 18px; color: var(--ink-soft); }
+
+/* ---------- QUIZ (Q&A) ---------- */
+.q { border: 2px solid var(--pink-100); border-radius: 18px; padding: 14px 18px 10px; margin-bottom: 14px; background: #fff; }
+.q legend { padding: 0 6px; }
+.q label { display: inline-flex; align-items: center; gap: 6px; margin: 6px 18px 6px 0; cursor: pointer; font-weight: 600; }
+.q input { accent-color: var(--pink-500); }
+.q.right { border-color: var(--leaf); background: #f3fbef; }
+.q.wrong { border-color: var(--pink-400); background: var(--pink-50); }
+.q .explain { display: block; font-size: .85rem; font-weight: 700; margin-top: 4px; }
+.q.right .explain { color: #4c8a33; }
+.q.wrong .explain { color: var(--pink-500); }
+.quiz-result { display: none; margin-top: 18px; padding: 20px; border-radius: 20px; text-align: center; background: var(--pink-100); }
+.quiz-result.show { display: block; }
+.quiz-result b { display: block; font-family: var(--font-serif); font-style: italic; font-size: 2.6rem; color: var(--pink-500); }
+
+/* ---------- TƯỜNG LỜI NHẮN (Feedback) ---------- */
+.note-form { display: grid; gap: 10px; margin-bottom: 22px; }
+.note-form input {
+  font: inherit; padding: 12px 16px; border-radius: 16px;
+  border: 2px solid var(--pink-200); background: #fff; color: var(--ink);
+}
+.note-form input:focus { outline: none; border-color: var(--pink-400); }
+.note-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+.sticky {                                     /* giấy note */
+  position: relative; padding: 18px 16px 14px; font-size: .92rem;
+  background: #fff8c9; border-radius: 4px 4px 18px 4px; transform: rotate(-1.5deg);
+  box-shadow: 0 10px 18px -10px rgba(120, 60, 40, .35);
+}
+.sticky:nth-child(3n+2) { background: #ffdbe4; transform: rotate(1.5deg); }
+.sticky:nth-child(3n)   { background: #dff1d6; transform: rotate(-.5deg); }
+.sticky::before {                             /* miếng băng dính */
+  content: ""; position: absolute; top: -8px; left: 50%; width: 60px; height: 18px;
+  transform: translateX(-50%) rotate(-3deg); background: rgba(255, 255, 255, .6);
+}
+.sticky b { display: block; margin-top: 8px; font-size: .8rem; color: var(--ink-soft); }
+
+/* ---------- BẢNG ---------- */
+.table-wrap { overflow-x: auto; margin-bottom: 26px; }
+.data-table { width: 100%; border-collapse: collapse; background: var(--cream); border: 1px solid var(--line); font-size: .93rem; }
+.data-table th {
+  background: var(--pink-400); color: #fff; text-align: left; padding: 11px 14px;
+  font-family: var(--font-cond); font-weight: 500; letter-spacing: .05em; text-transform: uppercase;
+}
+.data-table td { padding: 11px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+.data-table tr:nth-child(even) td { background: rgba(251, 201, 213, .25); }
+.data-table .grp td {                         /* dòng nhóm: Web Dramas, Studio Albums… */
+  background: var(--pink-100); font-family: var(--font-cond); font-weight: 600;
+  text-transform: uppercase; letter-spacing: .05em; color: var(--pink-500);
+}
+.data-table ol { padding-left: 20px; }
+
+/* ---------- DÒNG THỜI GIAN CHẤM VÀNG (Career Highlights) ---------- */
+.timeline { list-style: none; border-left: 3px dotted var(--pink-400); margin-left: 8px; }
+.timeline li { position: relative; padding: 0 0 20px 22px; line-height: 1.6; }
+.timeline li:last-child { padding-bottom: 4px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -9px; top: 6px; width: 15px; height: 15px; border-radius: 50%;
+  background: var(--sun); box-shadow: 0 0 0 4px var(--cream);
+}
+.timeline b { color: var(--pink-500); }
+
+/* ---------- THƯ VIỆN ẢNH (xếp kiểu Pinterest bằng columns) ---------- */
+.gallery { columns: 4 220px; column-gap: 16px; }
+.gallery figure {
+  break-inside: avoid; margin-bottom: 16px; padding: 8px 8px 0; cursor: zoom-in;
+  background: var(--cream); border-radius: 16px; box-shadow: var(--shadow); transition: transform .25s;
+}
+.gallery figure:nth-child(odd):hover  { transform: rotate(-1.5deg) scale(1.02); }
+.gallery figure:nth-child(even):hover { transform: rotate(1.5deg) scale(1.02); }
+.gallery img { width: 100%; border-radius: 10px; }
+.gallery figcaption { font-size: .8rem; font-weight: 700; color: var(--ink-soft); padding: 8px 4px 10px; text-align: center; }
+
+/* ---------- TAB bằng radio + label (không cần JavaScript) ---------- */
+.tab-input { position: absolute; opacity: 0; pointer-events: none; }
+.tabs { display: flex; flex-wrap: wrap; border-bottom: 2px solid var(--pink-400); margin-bottom: 24px; }
+.tabs label {
+  font-family: var(--font-cond); font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em;
+  padding: 12px 24px; margin-right: 4px; cursor: pointer; color: var(--ink);
+  background: var(--cream); border: 1px solid var(--line); border-bottom: 0;
+}
+.tab-panel { display: none; }
+#t-picture:checked ~ .tabs label[for="t-picture"],
+#t-video:checked ~ .tabs label[for="t-video"],
+#t-bts:checked ~ .tabs label[for="t-bts"],
+#e-schedule:checked ~ .tabs label[for="e-schedule"],
+#e-concerts:checked ~ .tabs label[for="e-concerts"] { background: var(--pink-500); color: #fff; border-color: var(--pink-500); }
+#t-picture:checked ~ #p-picture, #t-video:checked ~ #p-video, #t-bts:checked ~ #p-bts,
+#e-schedule:checked ~ #p-schedule, #e-concerts:checked ~ #p-concerts { display: block; }
+.anchor { display: block; position: relative; top: -130px; visibility: hidden; }   /* điểm neo cho #picture, #video… */
+
+/* ---------- THẺ VIDEO (Home + Profile) ---------- */
+.vid { display: block; text-decoration: none; color: inherit; margin-bottom: 22px; }
+.vid:last-child { margin-bottom: 0; }
+.vid .thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
+.vid .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.vid:hover .thumb img { transform: scale(1.05); }
+.vid .thumb::after {                          /* nút play */
+  content: "▶"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; padding-left: 4px;
+  background: rgba(255, 246, 232, .9); color: var(--pink-500); font-size: 1.2rem;
+}
+.vid .badge {
+  position: absolute; left: 0; bottom: 0; z-index: 2; padding: 6px 12px;
+  background: var(--cream); color: var(--pink-500);
+  font-family: var(--font-cond); font-size: .85rem; font-weight: 600; letter-spacing: .08em;
+}
+.vid time {
+  display: block; margin-top: 10px; color: var(--pink-400);
+  font-family: var(--font-cond); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;
+}
+.vid h4 { font-family: var(--font-cond); font-size: 1.15rem; text-transform: uppercase; color: var(--pink-500); line-height: 1.25; letter-spacing: .02em; }
+
+@media (max-width: 680px) {
+  .form .row { grid-template-columns: 1fr; }
+}
