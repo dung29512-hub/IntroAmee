@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMEE fan website — TKUDW1 course project">
+  <title>Q&A | AMEE — dreAMEE world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="home.html"><b>AMEE</b><span>dreamee world</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" title="dreAMEE / MỘNGMEE theme">☾</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-btn" aria-label="Menu">☰</label>
+      <nav>
+        <ul class="menu">
+          <li><a href="home.html">Home</a></li>
+          <li class="has-sub"><a href="profile.html">Profile</a>
+            <ul class="submenu">
+              <li><a href="profile.html#about">About AMEE</a></li>
+              <li><a href="profile.html#albums">Albums &amp; Music Projects</a></li>
+              <li class="has-sub"><a href="profile.html#gallery">Gallery</a><ul class="submenu"><li><a href="profile.html#picture">Picture</a></li><li><a href="profile.html#video">Video</a></li><li><a href="profile.html#behind-the-scenes">Behind the Scenes</a></li></ul></li>
+              <li class="has-sub"><a href="profile.html#events">Events</a><ul class="submenu"><li><a href="profile.html#schedule">Schedule</a></li><li><a href="profile.html#concerts">Concerts</a></li></ul></li>
+              <li><a href="profile.html#news">News</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="question&amp;answer.html" class="active">Q&amp;A</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head"><h1>Q&amp;A</h1><p>Questions fans often ask ♡</p></section>
+  <main class="container" style="padding-bottom:70px">
+    <div class="panel" style="margin-bottom:30px">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq" style="margin-top:16px">
+        <details open><summary>What is AMEE's real name?</summary><p>AMEE's full name is Trần Huyền My.</p></details>
+        <details><summary>When and where was AMEE born?</summary><p>She was born on March 23, 2000 in Hà Nội, Vietnam.</p></details>
+        <details><summary>When did AMEE debut?</summary><p>She officially debuted as a solo artist in 2019 with “Anh Nhà Ở Đâu Thế?” featuring B Ray.</p></details>
+        <details><summary>How many albums does AMEE have?</summary><p>AMEE has one studio album, dreAMEE (June 28, 2020), an acoustic version of it, and the EP MỘNGMEE (August 3, 2024).</p></details>
+        <details><summary>What awards has AMEE won?</summary><p>Highlights include Best New Artist at the Devotion Music Awards 2020 and Best New Artist of Vietnam at MAMA 2020.</p></details>
+        <details><summary>Has AMEE acted in films?</summary><p>Yes. After several web dramas, she made her feature film debut in The Guardian (Thiên Thần Hộ Mệnh, 2021).</p></details>
+        <details><summary>Which company manages AMEE now?</summary><p>She was with ST.319 Entertainment from 2015 to 2025, and began her independent era with T.H.M Entertainment in 2025.</p></details>
+        <details><summary>Where can I listen to AMEE's music?</summary><p>On her official YouTube channel, Spotify, Apple Music, TikTok and other streaming platforms.</p></details>
+        <details><summary>Is this the official AMEE website?</summary><p>No. This is a fan-made website created for the Web Application Design 1 course. All images belong to their owners.</p></details>
+      </div>
+    </div>
+    <div class="panel" id="quiz">
+      <h2>Fan Quiz — How well do you know AMEE?</h2>
+      <p style="margin:6px 0 18px">10 questions for true fans. Choose your answers and press “Check”.</p>
+      <form id="quiz-form">
+        <fieldset class="q" data-answer="1">
+          <legend><b>Q1.</b> What is AMEE's full name?</legend>
+          <label><input type="radio" name="q0" value="0"> Trần Hà My</label>
+          <label><input type="radio" name="q0" value="1"> Trần Huyền My</label>
+          <label><input type="radio" name="q0" value="2"> Nguyễn Huyền My</label>
+          <label><input type="radio" name="q0" value="3"> Trần Thu My</label>
+        </fieldset>
+        <fieldset class="q" data-answer="0">
+          <legend><b>Q2.</b> What is AMEE's birthday?</legend>
+          <label><input type="radio" name="q1" value="0"> March 23, 2000</label>
+          <label><input type="radio" name="q1" value="1"> June 28, 2000</label>
+          <label><input type="radio" name="q1" value="2"> March 23, 1999</label>
+          <label><input type="radio" name="q1" value="3"> August 3, 2001</label>
+        </fieldset>
+        <fieldset class="q" data-answer="2">
+          <legend><b>Q3.</b> Which song was AMEE's official debut?</legend>
+          <label><input type="radio" name="q2" value="0"> Đen Đá Không Đường</label>
+          <label><input type="radio" name="q2" value="1"> Mama Boy</label>
+          <label><input type="radio" name="q2" value="2"> Anh Nhà Ở Đâu Thế?</label>
+          <label><input type="radio" name="q2" value="3"> Mộng Yu</label>
+        </fieldset>
+        <fieldset class="q" data-answer="1">
+          <legend><b>Q4.</b> What is the name of AMEE's debut studio album?</legend>
+          <label><input type="radio" name="q3" value="0"> MỘNGMEE</label>
+          <label><input type="radio" name="q3" value="1"> dreAMEE</label>
+          <label><input type="radio" name="q3" value="2"> Hai Mươi Hai</label>
+          <label><input type="radio" name="q3" value="3"> Over The Moon</label>
+        </fieldset>
+        <fieldset class="q" data-answer="3">
+          <legend><b>Q5.</b> Who features on “Mộng Yu”?</legend>
+          <label><input type="radio" name="q4" value="0"> B Ray</label>
+          <label><input type="radio" name="q4" value="1"> Ricky Star</label>
+          <label><input type="radio" name="q4" value="2"> ViruSs</label>
+          <label><input type="radio" name="q4" value="3"> RPT MCK</label>
+        </fieldset>
+        <fieldset class="q" data-answer="1">
+          <legend><b>Q6.</b> How many tracks are on the EP MỘNGMEE?</legend>
+          <label><input type="radio" name="q5" value="0"> 3</label>
+          <label><input type="radio" name="q5" value="1"> 5</label>
+          <label><input type="radio" name="q5" value="2"> 8</label>
+          <label><input type="radio" name="q5" value="3"> 10</label>
+        </fieldset>
+        <fieldset class="q" data-answer="0">
+          <legend><b>Q7.</b> “Shay Nắnggg” is a collaboration with…</legend>
+          <label><input type="radio" name="q6" value="0"> Obito</label>
+          <label><input type="radio" name="q6" value="1"> Karik</label>
+          <label><input type="radio" name="q6" value="2"> Andiez</label>
+          <label><input type="radio" name="q6" value="3"> Kay Trần</label>
+        </fieldset>
+        <fieldset class="q" data-answer="1">
+          <legend><b>Q8.</b> In which film did AMEE make her feature film debut?</legend>
+          <label><input type="radio" name="q7" value="0"> School Mission</label>
+          <label><input type="radio" name="q7" value="1"> The Guardian (Thiên Thần Hộ Mệnh)</label>
+          <label><input type="radio" name="q7" value="2"> Desert Island Mayhem</label>
+          <label><input type="radio" name="q7" value="3"> Hai Mươi Hai</label>
+        </fieldset>
+        <fieldset class="q" data-answer="1">
+          <legend><b>Q9.</b> Which award did AMEE receive at MAMA 2020?</legend>
+          <label><input type="radio" name="q8" value="0"> Best Female Artist</label>
+          <label><input type="radio" name="q8" value="1"> Best New Artist of Vietnam</label>
+          <label><input type="radio" name="q8" value="2"> Song of the Year</label>
+          <label><input type="radio" name="q8" value="3"> Best Dance Performance</label>
+        </fieldset>
+        <fieldset class="q" data-answer="2">
+          <legend><b>Q10.</b> What is AMEE's management company in her independent era?</legend>
+          <label><input type="radio" name="q9" value="0"> ST.319 Entertainment</label>
+          <label><input type="radio" name="q9" value="1"> SpaceSpeakers</label>
+          <label><input type="radio" name="q9" value="2"> T.H.M Entertainment</label>
+          <label><input type="radio" name="q9" value="3"> M-TP Entertainment</label>
+        </fieldset>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+          <button class="btn" type="submit">Check ✿</button>
+          <button class="btn ghost" type="reset">Try again</button>
+        </div>
+        <div class="quiz-result" id="quiz-result"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer v2">
+    <div class="foot-grid">
+      <div class="foot-co">
+        <h3>ST.319 Entertainment Co., Ltd</h3>
+        <p>16–18 Street No. 65, An Khanh Ward, Ho Chi Minh City, Vietnam.<br>
+        Founded on January 11, 2011 · Founder: Aiden Nguyen</p>
+      </div>
+      <div>
+        <form class="signup" id="signup">
+          <input type="email" placeholder="Email address" required aria-label="Email address">
+          <button type="submit">Sign up</button>
+        </form>
+        <p class="signup-msg" id="signup-msg"></p>
+      </div>
+      <div class="foot-logo"><img src="assets/images/st319-logo.jpg" alt="ST.319 Entertainment"></div>
+    </div>
+    <div class="foot-bar">
+      <a href="home.html">Home</a><a href="profile.html">Profile</a><a href="contact.html">Contact Us</a><a href="feedback.html">Feedback</a><a href="question&amp;answer.html">Q&amp;A</a>
+      <small>© 2026 LeDung · Web Application Design 1 (TKUDW1) course project — Hai Phong University.<br>
+      Fan-made website for learning purposes, not affiliated with AMEE or ST.319 Entertainment. All images belong to their owners.</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

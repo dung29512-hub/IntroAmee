@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMEE fan website — TKUDW1 course project">
+  <title>Feedback | AMEE — dreAMEE world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="home.html"><b>AMEE</b><span>dreamee world</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" title="dreAMEE / MỘNGMEE theme">☾</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-btn" aria-label="Menu">☰</label>
+      <nav>
+        <ul class="menu">
+          <li><a href="home.html">Home</a></li>
+          <li class="has-sub"><a href="profile.html">Profile</a>
+            <ul class="submenu">
+              <li><a href="profile.html#about">About AMEE</a></li>
+              <li><a href="profile.html#albums">Albums &amp; Music Projects</a></li>
+              <li class="has-sub"><a href="profile.html#gallery">Gallery</a><ul class="submenu"><li><a href="profile.html#picture">Picture</a></li><li><a href="profile.html#video">Video</a></li><li><a href="profile.html#behind-the-scenes">Behind the Scenes</a></li></ul></li>
+              <li class="has-sub"><a href="profile.html#events">Events</a><ul class="submenu"><li><a href="profile.html#schedule">Schedule</a></li><li><a href="profile.html#concerts">Concerts</a></li></ul></li>
+              <li><a href="profile.html#news">News</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="feedback.html" class="active">Feedback</a></li>
+          <li><a href="question&amp;answer.html">Q&amp;A</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head"><h1>Feedback</h1><p>Your thoughts make this website better ♡</p></section>
+  <main class="container two-col" style="padding-bottom:70px">
+    <div class="panel">
+      <h2>Website Feedback</h2>
+      <form class="form" id="feedback">
+        <div class="row">
+          <div><label for="name">Full name</label><input id="name" required placeholder="Nguyen Van A"></div>
+          <div><label for="email">Email</label><input id="email" type="email" required placeholder="you@gmail.com"></div>
+        </div>
+        <div class="row">
+          <div><label for="type">Feedback type</label><select id="type"><option>Website design</option><option>Content</option><option>Report a bug</option><option>Other</option></select></div>
+          <div><label for="song">Favourite AMEE song</label><select id="song"><option>Anh Nhà Ở Đâu Thế?</option><option>Đen Đá Không Đường</option><option>Trời Giấu Trời Mang Đi</option><option>Sao Anh Chưa Về Nhà</option><option>Yêu Thì Yêu Không Yêu Thì Yêu</option><option>Mama Boy</option><option>Hai Mươi Hai (22)</option><option>Shay Nắnggg</option><option>Ưng Quá Chừng</option><option>MỘNG YU</option></select></div>
+        </div>
+        <div><label>Rate this website</label>
+          <div class="hearts">
+            <input type="radio" name="r" id="r5" value="5"><label for="r5">♥</label>
+            <input type="radio" name="r" id="r4" value="4"><label for="r4">♥</label>
+            <input type="radio" name="r" id="r3" value="3"><label for="r3">♥</label>
+            <input type="radio" name="r" id="r2" value="2"><label for="r2">♥</label>
+            <input type="radio" name="r" id="r1" value="1"><label for="r1">♥</label>
+          </div>
+        </div>
+        <div><label for="msg">Your feedback</label><textarea id="msg" required placeholder="Tell us what you think…"></textarea></div>
+        <div><button class="btn" type="submit">Send feedback ♡</button></div>
+        <div class="thanks" id="thanks">Thank you for your feedback ✿</div>
+      </form>
+    </div>
+    <div class="panel" id="loi-nhan">
+      <h2>Message Wall for AMEE</h2>
+      <p style="margin-bottom:18px">Leave a little note for AMEE — notes are saved in your browser.</p>
+      <form id="note-form" class="note-form" style="grid-template-columns:1fr">
+        <input id="note-name" placeholder="Your name" maxlength="30" required>
+        <input id="note-text" placeholder="Your message (max 120 characters)" maxlength="120" required>
+        <button class="btn" type="submit">Pin it ♡</button>
+      </form>
+      <div class="note-wall" id="note-wall">
+        <div class="sticky"><p>Welcome to dreAMEE world! Leave a sweet message here ✿</p><b>— LeDung (admin)</b></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer v2">
+    <div class="foot-grid">
+      <div class="foot-co">
+        <h3>ST.319 Entertainment Co., Ltd</h3>
+        <p>16–18 Street No. 65, An Khanh Ward, Ho Chi Minh City, Vietnam.<br>
+        Founded on January 11, 2011 · Founder: Aiden Nguyen</p>
+      </div>
+      <div>
+        <form class="signup" id="signup">
+          <input type="email" placeholder="Email address" required aria-label="Email address">
+          <button type="submit">Sign up</button>
+        </form>
+        <p class="signup-msg" id="signup-msg"></p>
+      </div>
+      <div class="foot-logo"><img src="assets/images/st319-logo.jpg" alt="ST.319 Entertainment"></div>
+    </div>
+    <div class="foot-bar">
+      <a href="home.html">Home</a><a href="profile.html">Profile</a><a href="contact.html">Contact Us</a><a href="feedback.html">Feedback</a><a href="question&amp;answer.html">Q&amp;A</a>
+      <small>© 2026 LeDung · Web Application Design 1 (TKUDW1) course project — Hai Phong University.<br>
+      Fan-made website for learning purposes, not affiliated with AMEE or ST.319 Entertainment. All images belong to their owners.</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

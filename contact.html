@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMEE fan website — TKUDW1 course project">
+  <title>Contact Us | AMEE — dreAMEE world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="home.html"><b>AMEE</b><span>dreamee world</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" title="dreAMEE / MỘNGMEE theme">☾</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-btn" aria-label="Menu">☰</label>
+      <nav>
+        <ul class="menu">
+          <li><a href="home.html">Home</a></li>
+          <li class="has-sub"><a href="profile.html">Profile</a>
+            <ul class="submenu">
+              <li><a href="profile.html#about">About AMEE</a></li>
+              <li><a href="profile.html#albums">Albums &amp; Music Projects</a></li>
+              <li class="has-sub"><a href="profile.html#gallery">Gallery</a><ul class="submenu"><li><a href="profile.html#picture">Picture</a></li><li><a href="profile.html#video">Video</a></li><li><a href="profile.html#behind-the-scenes">Behind the Scenes</a></li></ul></li>
+              <li class="has-sub"><a href="profile.html#events">Events</a><ul class="submenu"><li><a href="profile.html#schedule">Schedule</a></li><li><a href="profile.html#concerts">Concerts</a></li></ul></li>
+              <li><a href="profile.html#news">News</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="question&amp;answer.html">Q&amp;A</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head"><h1>Contact Us</h1><p>Let's stay connected ♡</p></section>
+  <main class="container two-col" style="padding-bottom:70px">
+    <div class="panel">
+      <h2>Official Channels</h2>
+      <ul class="contact-list">
+        <li><span class="ico">▶</span><div><b>YouTube</b><small>Official MVs, live stages and behind the scenes</small></div></li>
+        <li><span class="ico">f</span><div><b>Facebook</b><small>AMEE official fanpage</small></div></li>
+        <li><span class="ico">◎</span><div><b>Instagram</b><small>Daily photos of AMEE</small></div></li>
+        <li><span class="ico">♪</span><div><b>Spotify · Apple Music · TikTok</b><small>Stream dreAMEE and MỘNGMEE</small></div></li>
+      </ul>
+      <h2 style="margin-top:28px">Management</h2>
+      <div class="mgmt">
+        <div><b>T.H.M Entertainment</b><small>Current management company (from December 2025)</small></div>
+        <div><b>ST.319 Entertainment Co., Ltd</b><small>Former label (2015 – 2025) · 16–18 Street No. 65, An Khanh Ward, Ho Chi Minh City</small></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Send a Message</h2>
+      <p style="margin-bottom:18px">Questions about this website? Leave us a message below.</p>
+      <form class="form" id="feedback">
+        <div><label for="c-name">Your name</label><input id="c-name" required placeholder="Nguyen Van A"></div>
+        <div><label for="c-email">Email</label><input id="c-email" type="email" required placeholder="you@gmail.com"></div>
+        <div><label for="c-topic">Topic</label><select id="c-topic"><option>General question</option><option>Report wrong information</option><option>Collaboration</option></select></div>
+        <div><label for="c-msg">Message</label><textarea id="c-msg" required placeholder="Write your message…"></textarea></div>
+        <div><button class="btn" type="submit">Send message</button></div>
+        <div class="thanks" id="thanks">Thank you! Your message has been received ✿ (demo form)</div>
+      </form>
+      <h2 style="margin-top:28px">Website Author</h2>
+      <ul class="contact-list">
+        <li><span class="ico">☺</span><div><b>LeDung</b><small>IT student — Hai Phong University</small></div></li>
+        <li><span class="ico">✉</span><div><b>Email</b><small>your-email@example.com</small></div></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer v2">
+    <div class="foot-grid">
+      <div class="foot-co">
+        <h3>ST.319 Entertainment Co., Ltd</h3>
+        <p>16–18 Street No. 65, An Khanh Ward, Ho Chi Minh City, Vietnam.<br>
+        Founded on January 11, 2011 · Founder: Aiden Nguyen</p>
+      </div>
+      <div>
+        <form class="signup" id="signup">
+          <input type="email" placeholder="Email address" required aria-label="Email address">
+          <button type="submit">Sign up</button>
+        </form>
+        <p class="signup-msg" id="signup-msg"></p>
+      </div>
+      <div class="foot-logo"><img src="assets/images/st319-logo.jpg" alt="ST.319 Entertainment"></div>
+    </div>
+    <div class="foot-bar">
+      <a href="home.html">Home</a><a href="profile.html">Profile</a><a href="contact.html">Contact Us</a><a href="feedback.html">Feedback</a><a href="question&amp;answer.html">Q&amp;A</a>
+      <small>© 2026 LeDung · Web Application Design 1 (TKUDW1) course project — Hai Phong University.<br>
+      Fan-made website for learning purposes, not affiliated with AMEE or ST.319 Entertainment. All images belong to their owners.</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
